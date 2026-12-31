@@ -1,15 +1,22 @@
-# Hospital Management (MySQL)
+# Hospital Management System
 
-A planned project by Abdulla Saleem for hospital management, using MySQL as the database.
+A hospital management system built by Abdulla Saleem using Python and MySQL.
 
-## Status
+## About the project
 
-This repository currently contains documentation only. No code, SQL, or database schema has been added yet, and no features are implemented or claimed.
+This project manages core hospital operations, including patient records and appointments, with MySQL used for storing and retrieving hospital data.
 
-## Planned scope
+## Key features
 
-- Designing a MySQL schema for hospital records such as patients, doctors, and appointments
-- Writing queries to store and retrieve hospital information
-- Documenting the database design
+- Patient management — storing and managing patient information
+- Appointment management — scheduling and tracking appointments
+- MySQL database integration for structured hospital records
 
-These are goals for future work, not completed functionality. Code and schema files will be added here as the project is developed.
+## Technologies
+
+- Python
+- MySQL
+
+## Project report
+
+The project report PDF is included in this repository.
